@@ -49,48 +49,20 @@ window.ITEMS = [
   {
     space: "주방",
     type: "가전",
-    category: "냉장고",
-    name: "냉장고 (비스포크 1도어 키친핏 409L, 냉장 전용, 좌열림)",
+    category: "냉장고 세트",
+    name: "냉동고 + 냉장고 + 김치플러스 1도어 키친핏 3대 세트 (347/409/348L)",
     brand: "삼성전자",
     model: "RR40C7905DEW",
-    image: "images/fridge-rr40c7905.jpg",
-    size: { w: "595", h: "1853", d: "688" },
-    power: "",                     // 예: "220V 일반 콘센트"
-    install: "빌트인 냉장고장 안 (키친핏: 싱크대 깊이 700mm 기준)",  // 설치 방식·위치
-    water: "",                     // 급수·배수·배기 필요 여부
+    image: "images/fridge-set-1door3.jpg",
+    size: { w: "1785", h: "1853", d: "688" },   // 3대 합계 가로 (595 × 3), 설치 틈 제외
+    finish: "",
+    position: "",
+    power: "",
+    install: "빌트인 냉장고장 안 (키친핏: 냉장고장 깊이 700mm 기준)",
+    water: "",
     status: "검토 중",
-    link: "https://org-sec-b2c.samsung.com/sec/refrigerators/one-door-rr40c7805ap-d2c/RR40C7905AP/",
-    note: "조리대 쪽 첫 번째 칸"
-  },
-  {
-    space: "주방",
-    type: "가전",
-    category: "냉장고",
-    name: "냉동고 (1도어) - 예시",
-    brand: "",
-    model: "",
-    size: { w: "", h: "", d: "" },
-    power: "",
-    install: "빌트인 냉장고장 안",
-    water: "",
-    status: "미정",
-    link: "",
-    note: "가운데 칸"
-  },
-  {
-    space: "주방",
-    type: "가전",
-    category: "냉장고",
-    name: "김치냉장고 (1도어) - 예시",
-    brand: "",
-    model: "",
-    size: { w: "", h: "", d: "" },
-    power: "",
-    install: "빌트인 냉장고장 안",
-    water: "",
-    status: "미정",
-    link: "",
-    note: "거실 쪽 끝 칸"
+    link: "https://www.samsung.com/sec/refrigerators/package-rr40c7905det-d2c/RR40C7905DET/",
+    note: "한 대씩 595 × 1853 × 688mm (가로 × 높이 × 깊이), 3대 나란히 가로 합계 1,785mm(설치 틈 제외, 삼성 설치가이드로 여유 치수 확인 필요). 냉동고 347L 우열림, 냉장고 409L 좌열림, 김치플러스 348L 좌열림(삼성 공식몰 세트 기준). 사진과 링크는 같은 세트의 에센셜 베이지 색상(RR40C7905DET)이에요."
   },
   {
     space: "주방",
