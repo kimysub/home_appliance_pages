@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>가전·마감재·욕실 사양표</title>
+<meta name="claude:search" content="인테리어 시공 업체와 공유하는 집 사양표. 공간별 표에 가전, 주방 상판, 수전, 세면대의 사진, 브랜드·모델, 크기, 마감, 설치 메모를 한 줄씩 정리하고 공간·종류·상태로 걸러 볼 수 있어요. 제품 사양 목록, 시공 체크리스트 같은 페이지예요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+  <div class="wrap head">
+    <div>
+      <h1 id="site-title">사양표</h1>
+      <p id="site-subtitle" class="sub"></p>
+    </div>
+    <dl class="tally" id="summary" aria-label="상태별 개수"></dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="bar">
+    <p id="site-meta" class="meta"></p>
+    <button type="button" id="print-btn" class="ghost">인쇄 / PDF</button>
+  </div>
+  <p id="site-notice" class="notice" hidden></p>
+
+  <section class="controls" aria-label="필터">
+    <div class="chips" id="space-filter" role="group" aria-label="공간"></div>
+    <div class="row">
+      <div class="chips" id="type-filter" role="group" aria-label="종류"></div>
+      <div class="chips" id="status-filter" role="group" aria-label="상태"></div>
+      <input type="search" id="search" placeholder="품목·모델·마감 검색" aria-label="검색">
+    </div>
+  </section>
+
+  <nav class="jump scroll" id="jump" aria-label="공간으로 이동"></nav>
+  <div id="list" aria-live="polite"></div>
+  <p id="empty" class="empty" hidden>조건에 맞는 항목이 없어요.</p>
+</main>
+
+<footer class="wrap foot">치수 단위는 mm예요. 사진이나 모델명을 누르면 제조사 페이지가 열려요.</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
