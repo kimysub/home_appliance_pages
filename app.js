@@ -49,7 +49,6 @@
   };
   const etc = it => {
     const rows = [
-      ["상태", `<span class="st-${it.status.replace(/\s/g, "")}">${esc(it.status)}</span>`, true],
       ["마감", esc(it.finish), filled(it.finish)],
       ["설치", esc(it.install), filled(it.install)],
       ["위치", esc(it.position), filled(it.position)],
