@@ -63,6 +63,7 @@
     <td class="i" data-l="품목">${item(it)}</td>
     <td data-l="제품 이름 & 회사">${product(it)}</td>
     <td data-l="크기 (mm)">${size(it)}</td>
+    <td class="when" data-l="설치 시기">${esc(it.when || "TBD")}</td>
     <td data-l="기타 사항">${etc(it)}</td>
     <td class="memo" data-l="메모">${esc(it.note || "")}</td>
   </tr>`;
@@ -78,7 +79,7 @@
     const shown = ITEMS.filter(matches);
     document.getElementById("list").innerHTML = SPACES.map(s => {
       const items = shown.filter(it => it.space === s);
-      return items.length ? `<tr class="group"><td colspan="6">${esc(s)}<span>${items.length}개</span></td></tr>` + items.map(row).join("") : "";
+      return items.length ? `<tr class="group"><td colspan="7">${esc(s)}<span>${items.length}개</span></td></tr>` + items.map(row).join("") : "";
     }).join("");
     document.getElementById("empty").hidden = shown.length > 0;
     document.getElementById("space-filter").innerHTML = ["전체", ...SPACES].map(s =>
