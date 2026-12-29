@@ -78,7 +78,7 @@ window.ITEMS = [
     water: "열·수증기 빠질 공간 필요",
     status: "검토 중",
     link: "https://www.samsung.com/sec/support/model/MC35R8088LC/",
-    note: ""
+    note: "사진은 같은 모델의 흰색 제품(해외 판매 색상)이에요."
   },
   {
     space: "주방",
