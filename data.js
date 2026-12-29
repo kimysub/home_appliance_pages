@@ -136,7 +136,7 @@ window.ITEMS = [
     name: "로봇청소기 (직배수 스테이션)",
     brand: "드리미",
     model: "X60 Master 직배수",
-    image: "",
+    image: "images/dreame-x60-master.jpg",
     size: { w: "416", h: "", d: "" },
     power: "",
     install: "스테이션 자리",
