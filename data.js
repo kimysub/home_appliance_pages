@@ -22,7 +22,7 @@ window.SITE = {
 };
 
 // 공간 표시 순서 (필터 버튼 순서)
-window.SPACES = ["주방", "다용도실", "거실", "안방", "안방 욕실", "거실 욕실", "기타"];
+window.SPACES = ["현관", "주방", "다용도실", "거실", "안방", "안방 욕실", "거실 욕실", "기타"];
 
 // 종류 표시 순서
 window.TYPES = ["가전", "마감재", "수전·도기", "욕실 액세서리"];
@@ -452,5 +452,24 @@ window.ITEMS = [
     status: "확정",
     link: "https://piloto.co.kr/shop/product/product_view?product_cd=100946",
     note: "제조사 표기 크기 61 × 30 × 51mm (순서 표기 없음). 수전과 같은 브라운. 공식몰 22,000원 (VAT 별도)."
+  },
+{
+    space: "현관",
+    type: "가전",
+    category: "도어락",
+    name: "지문인식 스마트 도어락 (푸시풀, 주키)",
+    brand: "아카라",
+    model: "K100 (KL-D01D)",
+    image: "images/aqara-k100.jpg",
+    size: { w: "91", h: "386", d: "68" },
+    when: "필름 시공 첫날",
+    finish: "",
+    position: "현관문",
+    power: "AA 건전지 8개 (약 18개월, 하루 10회 기준), 비상 전원 9V 건전지",
+    install: "두께 40~50mm 방화문, 주키(모티스) 타공 설치",
+    water: "",
+    status: "확정",
+    link: "https://catalogue.aqara.kr/products/doorlock-k100",
+    note: "내화형 (제조사 표기 D-F-T-NK-M). 지문 50개까지. 앱 원격 기능은 스마트 허브 별도. 제조사 표시 543,400원, 설치 포함 판매가 643,400원 (오늘의집, 2026-12-29). 현관문 두께와 기존 도어락 구멍 크기는 시공 업체 확인 필요 (구멍이 크면 보강판 필요)."
   }
 ];
