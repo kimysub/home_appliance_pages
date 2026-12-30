@@ -471,5 +471,24 @@ window.ITEMS = [
     status: "확정",
     link: "https://catalogue.aqara.kr/products/doorlock-k100",
     note: "내화형 (제조사 표기 D-F-T-NK-M). 지문 50개까지. 앱 원격 기능은 스마트 허브 별도. 제조사 표시 543,400원, 설치 포함 판매가 643,400원 (오늘의집, 2026-12-29). 현관문 두께와 기존 도어락 구멍 크기는 시공 업체 확인 필요 (구멍이 크면 보강판 필요)."
+  },
+  {
+    space: "거실",
+    type: "가전",
+    category: "실링팬",
+    name: "거실 실링팬 52인치 (R타입, 3날개)",
+    brand: "로슬러",
+    model: "프라임3 R타입 (P3-52L)",
+    image: "images/rossler-prime3.jpg",
+    size: { w: "1320", h: "170", d: "1320" },
+    when: "TBD",
+    finish: "",
+    position: "거실 천장",
+    power: "",
+    install: "천장 부착 (전원 배선 필요)",
+    water: "",
+    status: "확정",
+    link: "https://store.ohou.se/goods/3922705",
+    note: "날개 지름 52인치(약 1,320mm), 높이 170mm는 상품명 표기. 소비전력과 설치비는 판매 페이지 상세 이미지에만 있어 확인 필요. 조명은 기본 없음(LED 키트 별도). 판매가 349,000원 (오늘의집, 2026-12-30). 2년 무상 현장 AS."
   }
 ];
