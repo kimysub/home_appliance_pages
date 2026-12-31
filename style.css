@@ -78,3 +78,5 @@ tr.group span{color:var(--mute);font-weight:400;margin-left:6px}
   .thumb,.nothumb{width:56px;height:56px}
   a{color:#000;text-decoration:none}
 }
+
+.guide{display:inline-block;margin-top:6px;font-weight:600}

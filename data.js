@@ -143,14 +143,14 @@ window.ITEMS = [
     brand: "드리미",
     model: "X60 Master 직배수",
     image: "images/dreame-x60-master.jpg",
-    size: { w: "416", h: "", d: "" },
+    size: { w: "416", h: "249", d: "442" },
     when: "입주청소 이후",
     power: "",
     install: "스테이션 자리",
     water: "급수·배수 연결 (직배수)",
     status: "검토 중",
     link: "https://plan.danawa.com/info/?nPlanSeq=12745",
-    note: "스테이션 크기 다나와 표기 416 × 249 × 442mm (가로×세로×깊이). 높이·깊이 순서는 확인 필요. 본체 350 × 350mm"
+    note: "스테이션 크기 (다나와 표기 416 × 249 × 442mm를 가로 × 높이 × 깊이로 읽었어요). 본체 350 × 350mm"
   },
   {
     space: "주방",
@@ -161,14 +161,15 @@ window.ITEMS = [
     brand: "DJI",
     model: "ROMO P2 직배수",
     image: "images/dji-romo-p2.jpg",
-    size: { w: "", h: "", d: "" },
+    size: { w: "416", h: "250", d: "450" },
     when: "입주청소 이후",
     power: "",
     install: "스테이션 자리",
     water: "급수·배수 연결 (직배수)",
     status: "검토 중",
     link: "https://store.dji.com/kr/product/dji-romo-p-2-auto-water-refill-drainage-version",
-    note: "스테이션 크기 확인 필요 (DJI 스토어에 없음). 사진은 물탱크 버전"
+    note: "스테이션 크기. 깊이 450mm는 리뷰 영상에만 나와요. 사진은 물탱크 버전이에요.",
+    guide: { label: "청소기장 설치 방법 (앞을 다 트는 형태)", href: "robot-cabinet-dji.html" }
   },
   {
     space: "다용도실",

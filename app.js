@@ -65,7 +65,7 @@
     <td data-l="크기 (mm)">${size(it)}</td>
     <td class="when" data-l="설치 시기">${esc(it.when || "TBD")}</td>
     <td data-l="기타 사항">${etc(it)}</td>
-    <td class="memo" data-l="메모">${esc(it.note || "")}</td>
+    <td class="memo" data-l="메모">${esc(it.note || "")}${it.guide && /^[\w.-]+\.html$/.test(it.guide.href) ? `<a class="guide" href="${esc(it.guide.href)}">${esc(it.guide.label)} →</a>` : ""}</td>
   </tr>`;
 
   const matches = it => {
